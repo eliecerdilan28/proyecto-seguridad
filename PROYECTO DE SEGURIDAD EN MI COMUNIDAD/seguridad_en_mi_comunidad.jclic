@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="seguridad_en_mi_comunidad" version="0.1.3">
+ <settings>
+  <title>SEGURIDAD EN MI COMUNIDAD</title>
+  <revision description="created" date="6/10/26" />
+  <descriptors />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="PUZZLE DOBLE" />
+  <item name="PUZZLE DE INTERCAMBIO" />
+  <item name="SOPA DE LETRAS" />
+  <item name="CRUCIGRAMA" />
+  <item name="RESPUESTA ESCRITA" />
+  <item name="ASOCIASION SIMPLE" />
+ </sequence>
+ <activities>
+  <activity class="@puzzles.ExchangePuzzle" name="PUZZLE DE INTERCAMBIO" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style />
+     <p>COMPLETA ESTE PUZZLE</p>
+    </cell>
+    <cell type="final">
+     <style />
+     <p>LO LOGRASTES!!!!!!!!!</p>
+    </cell>
+    <cell type="finalError">
+     <style />
+     <p>ERROR VUELVE A INTENTARLO BOEEEEEEEEEEEE</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" maxTime="50" countDownTime="false" maxActions="10" countDownActions="false" report="true" reportActions="false">
+    <container bgColor="0x0099FF">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x3333FF" border="true" />
+   </settings>
+   <cells rows="3" cols="3" border="true" image="6a528eae-7b05-4f85-9572-74399ebb0e23-resized.jpg">
+    <style />
+    <shaper class="@TriangularJigSaw" cols="3" rows="3" />
+   </cells>
+   <scramble times="31" />
+  </activity>
+  <activity class="@textGrid.CrossWord" name="CRUCIGRAMA" code="">
+   <description />
+   <messages>
+    <cell border="true" type="initial">
+     <style />
+     <p>COMENZAR</p>
+    </cell>
+    <cell type="final">
+     <style />
+     <p>LO LOGRASTES!!!!!!!!!!!!!!!</p>
+    </cell>
+    <cell border="true" type="finalError">
+     <style />
+     <p>INTENTALO OTRA VEZ</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <gradient source="0x000000" dest="0xFFFFFF" angle="0" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x9999FF" border="true" />
+   </settings>
+   <textGrid rows="18" columns="15" cellWidth="20.0" cellHeight="20.0" border="true">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <text>
+     <row>******************</row>
+     <row>******************</row>
+     <row>*********P********</row>
+     <row>*PREVENCION*******</row>
+     <row>****E****L********</row>
+     <row>****C****I********</row>
+     <row>****I****C********</row>
+     <row>****N****I********</row>
+     <row>****O****ALARMA***</row>
+     <row>***********L******</row>
+     <row>*******PROTECCION*</row>
+     <row>***********R******</row>
+     <row>***********T******</row>
+     <row>***********A******</row>
+     <row>******************</row>
+    </text>
+   </textGrid>
+   <cells rows="1" cols="3" cellWidth="200.0" cellHeight="60.0" border="true" id="acrossClues">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell id="1" item="0" />
+    <cell id="0" item="0" />
+    <cell id="1" item="2" />
+    <cell id="3" item="1" />
+    <cell id="3" item="0">
+     <p>PRECAUCION DE SEGURIDAD</p>
+    </cell>
+    <cell id="4" item="2" />
+    <cell id="4" item="1" />
+    <cell id="4" item="0" />
+    <cell id="5" item="2" />
+    <cell id="5" item="1" />
+    <cell id="5" item="0" />
+    <cell id="6" item="2" />
+    <cell id="6" item="1" />
+    <cell id="6" item="0" />
+    <cell id="7" item="2" />
+    <cell id="7" item="1" />
+    <cell id="7" item="0" />
+    <cell id="8" item="2" />
+    <cell id="8" item="1">
+     <p>SIRENA O DISPOSITIVO ACUSTICO QUE SIRVE PARA ALERTAR A LA COMUNIDAD</p>
+    </cell>
+    <cell id="8" item="0" />
+    <cell id="9" item="1" />
+    <cell id="9" item="0" />
+    <cell id="10" item="0">
+     <p>MANTENERSE ASALVO UNOS A OTROS Y CUIDAR LA INTEGRIDAD</p>
+    </cell>
+    <cell id="10" item="0" />
+    <cell id="11" item="1" />
+    <cell id="11" item="0" />
+    <cell id="12" item="1" />
+    <cell id="12" item="0" />
+    <cell id="13" item="1" />
+    <cell id="13" item="0" />
+    <cell id="14" item="0" />
+    <cell id="2" item="1" />
+    <cell id="2" item="0" />
+    <cell id="0" />
+    <cell id="1" />
+    <cell id="2" />
+   </cells>
+   <cells rows="1" cols="3" cellWidth="200.0" cellHeight="60.0" border="true" id="downClues">
+    <style />
+    <cell id="17" item="0" />
+    <cell id="16" item="1" />
+    <cell id="16" item="0" />
+    <cell id="15" item="1" />
+    <cell id="15" item="0" />
+    <cell id="7" item="2" />
+    <cell id="7" item="1" />
+    <cell id="7" item="0" />
+    <cell id="8" item="2" />
+    <cell id="8" item="1" />
+    <cell id="8" item="0" />
+    <cell id="9" item="2" />
+    <cell id="9" item="1" />
+    <cell id="9" item="0">
+     <p>AGENTE O GUARDIA DE SEGURIDAD PUBLICA</p>
+    </cell>
+    <cell id="10" item="3" />
+    <cell id="10" item="2" />
+    <cell id="10" item="1" />
+    <cell id="10" item="0" />
+    <cell id="11" item="1" />
+    <cell id="11" item="0" />
+    <cell id="12" item="2" />
+    <cell id="12" item="1" />
+    <cell id="12" item="0" />
+    <cell id="13" item="2" />
+    <cell id="13" item="1" />
+    <cell id="13" item="0" />
+    <cell id="14" item="2" />
+    <cell id="14" item="1" />
+    <cell id="14" item="0" />
+    <cell id="6" item="1" />
+    <cell id="6" item="0" />
+    <cell id="5" item="1" />
+    <cell id="5" item="0" />
+    <cell id="4" item="1" />
+    <cell id="4" item="0">
+     <p>RESIDENTE O HABITANTE DE UN VECINDARIO</p>
+    </cell>
+    <cell id="3" item="1" />
+    <cell id="3" item="0" />
+    <cell id="2" item="1" />
+    <cell id="2" item="0" />
+    <cell id="1" item="1" />
+    <cell id="1" item="0" />
+    <cell id="0" item="0" />
+    <cell id="0" />
+    <cell id="1" />
+    <cell id="2" />
+   </cells>
+   <layout position="AB" />
+  </activity>
+  <activity class="@puzzles.DoublePuzzle" name="PUZZLE DOBLE" code="">
+   <description>
+    <p>Proyecto pedagógico digital desarrollado en la plataforma JClic, diseñado para concientizar a los vecinos sobre la prevención de riesgos y la seguridad colectiva. A través de actividades lúdicas e interactivas, los usuarios aprenden a transformar entornos vulnerables en espacios seguros mediante la cooperación ciudadana.</p>
+   </description>
+   <messages>
+    <cell type="initial">
+     <style />
+     <p>COMPLETA ESTE ROMPECABEZAS</p>
+    </cell>
+    <cell type="final">
+     <style />
+     <p>LO LOGRASTE!!!!!!!!!!!! =D</p>
+    </cell>
+    <cell border="true" type="finalError">
+     <style />
+     <p>VUELVE A INTENTARLO!!!!!!!!</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" maxTime="50" countDownTime="false" maxActions="10" countDownActions="false" report="true" reportActions="false">
+    <container bgColor="0x3333FF">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xC0C0C0" border="true" />
+   </settings>
+   <cells rows="3" cols="3" border="true" image="IMG-20260610-WA0008-resized1.jpg">
+    <style />
+    <shaper class="@ClassicJigSaw" cols="3" rows="3" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@textGrid.WordSearch" name="SOPA DE LETRAS" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style />
+     <p>COMPLETA ESTA SOPA DE LETRAS</p>
+    </cell>
+    <cell type="final">
+     <style />
+     <p>OH LO LOGRASTE !!!!!</p>
+    </cell>
+    <cell type="finalError">
+     <style />
+     <p>VUELVE  A INTENTARLO :(</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0x00CCFF">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x0066FF" border="true" />
+   </settings>
+   <textGrid rows="15" columns="15" cellWidth="20.0" cellHeight="20.0" border="true">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <text>
+     <row>ABCOMUNIDAD***A</row>
+     <row>LDFIYERIGHSIGFL</row>
+     <row>BHJHJHBJHJLHHHU</row>
+     <row>CALLESUGHUHGHHM</row>
+     <row>YUERUTQWRXCWEJB</row>
+     <row>UYIURETFFSXAMKR</row>
+     <row>FHFHGBBVHGCBBNA</row>
+     <row>GFGSEGURIDADGTD</row>
+     <row>GOYWERTQDCBHGSO</row>
+     <row>RUYHFKI2PIQURHN</row>
+     <row>VMJHFBBNMCJHBVB</row>
+     <row>ALERTAVJUFJFJHF</row>
+     <row>HHHRITWEREIYOPX</row>
+     <row>BGVHHFBJHHBUJFN</row>
+     <row>BOTONFITYHHPWQF</row>
+    </text>
+   </textGrid>
+   <clues>
+    <clue id="0">SEGURIDAD</clue>
+    <clue id="1">BOTON</clue>
+    <clue id="2">ALERTA</clue>
+    <clue id="3">COMUNIDAD</clue>
+    <clue id="4">CALLE</clue>
+    <clue id="5">ALUMBRADO</clue>
+   </clues>
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESPUESTA ESCRITA" code="">
+   <description />
+   <messages>
+    <cell border="true" type="initial">
+     <style />
+     <p>RESUELVE</p>
+    </cell>
+    <cell border="true" type="final">
+     <style />
+     <p>FUAA GENIAL LO LOGRASTE</p>
+    </cell>
+    <cell border="true" type="finalError">
+     <style />
+     <p>VUELVE A INTENTARLO</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x33FF33" border="true" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="101.0" cellHeight="100.0" border="true" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell id="0" border="true">
+     <p>HABITANTES DEL BARRIO</p>
+    </cell>
+    <cell id="1" border="true">
+     <p>GRACIAS POR AVISAR</p>
+    </cell>
+    <cell id="2" border="true">
+     <p>AVISO DE RECIBIDO</p>
+    </cell>
+    <cell id="3" border="true">
+     <p>SUGURIDAD DE MI ESTANCIA</p>
+    </cell>
+    <cell id="4" border="true">
+     <p>BIENESTAR DE LA POBLACION</p>
+    </cell>
+    <cell id="5">
+     <p>SISTEMA DE INSEGURIDAD</p>
+    </cell>
+   </cells>
+   <cells rows="2" cols="3" cellWidth="50.0" cellHeight="29.0" border="true" id="answers">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell border="true">
+     <p>SEGURIDAD</p>
+    </cell>
+    <cell border="true">
+     <p>GBOTON DE ALERTA</p>
+    </cell>
+    <cell border="true">
+     <p>ALERTA</p>
+    </cell>
+    <cell border="true">
+     <p>COMUNIDAD</p>
+    </cell>
+    <cell border="true">
+     <p>ILUMINACION</p>
+    </cell>
+    <cell border="true">
+     <p>PANICO</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="ASOCIASION SIMPLE" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style />
+     <p>COMPLETA TU PUEDES</p>
+    </cell>
+    <cell type="final">
+     <style />
+     <p>FIN DE LA PARTIDA</p>
+    </cell>
+    <cell border="true" type="finalError">
+     <style />
+     <p>INTENTA OTRA VEZ</p>
+    </cell>
+   </messages>
+   <settings margin="8" maxTime="50" countDownTime="false" maxActions="10" countDownActions="false" report="true" reportActions="false">
+    <container bgColor="0x33FF33">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x666666" border="true" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="100.0" cellHeight="100.0" border="true" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="6a528eae-7b05-4f85-9572-74399ebb0e23-resized1.jpg" />
+    <cell image="IMG-20260610-WA0008-resized1.jpg" />
+    <cell image="ladron1-resized.jpg" />
+    <cell image="CAMARA.jpg" />
+    <cell image="download.jpg" />
+    <cell image="HHHHHH.jpg" />
+   </cells>
+   <cells rows="2" cols="3" cellWidth="100.0" cellHeight="100.0" border="true" id="secondary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell>
+     <p>COMUNIDAD</p>
+    </cell>
+    <cell border="true">
+     <p>BIENESTAR</p>
+    </cell>
+    <cell border="true">
+     <p>LADRON</p>
+    </cell>
+    <cell>
+     <p>VIGILANCIA</p>
+    </cell>
+    <cell>
+     <p>COMUNICACION</p>
+    </cell>
+    <cell>
+     <p>INFORMACION</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="6a528eae-7b05-4f85-9572-74399ebb0e23-resized.jpg" file="6a528eae-7b05-4f85-9572-74399ebb0e23-resized.jpg" />
+  <media name="6a528eae-7b05-4f85-9572-74399ebb0e23-resized1.jpg" file="6a528eae-7b05-4f85-9572-74399ebb0e23-resized1.jpg" />
+  <media name="CAMARA.jpg" file="camara.jpg" />
+  <media name="download.jpg" file="download.jpg" />
+  <media name="HHHHHH.jpg" file="hhhhhh.jpg" />
+  <media name="IMG-20260610-WA0008-resized1.jpg" file="img-20260610-wa0008-resized1.jpg" />
+  <media name="ladron1-resized.jpg" file="ladron1-resized.jpg" />
+ </mediaBag>
+</JClicProject>
+
